@@ -11,3 +11,14 @@ I converted raw 23 tables into structured
 
 To bring everything together, I used the modeled data to create an **interactive dashboard**, turning raw data into meaningful visual insights.
 
+
+<img width="878" height="327" alt="Screenshot 2026-11-26 103652" src="https://github.com/user-attachments/assets/19bdf4c2-671d-4ac9-891c-ab5528946137" />
+
+<img width="872" height="329" alt="Screenshot 2026-11-29 220827" src="https://github.com/user-attachments/assets/9770867e-16e5-4d15-8203-6a5c93b02923" />
+
+DASHBOARDS
+<img width="592" height="316" alt="Screenshot 2026-11-30 165505" src="https://github.com/user-attachments/assets/3591adeb-7ecf-4c75-a8e4-40e6137902a4" />
+
+<img width="574" height="304" alt="Screenshot 2026-11-30 165524" src="https://github.com/user-attachments/assets/5df99c55-9c1e-440e-8121-d0c9f398e86a" />
+
+
